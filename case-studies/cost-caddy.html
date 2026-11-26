@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cost Caddy — Custom AI</title>
-<meta name="description" content="Cost Caddy — a connected suite of agents taking over an F&B cost controller's full job, from the floor audit to the POS, invoice, and variance reports behind it that today get rebuilt by hand in Excel.">
+<meta name="description" content="Cost Caddy — an F&B cost controller's job, turned into agents: audits, POS and invoice checks, recipe costing, and margin reports in one system instead of Excel.">
 <link rel="icon" type="image/png" href="../logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
     <div class="container">
       <div class="cs-tag cs-reveal" data-load-delay="0">— FOOD & BEVERAGE / COST CONTROL</div>
       <h1 class="cs-title cs-reveal" data-load-delay="80">Cost Caddy</h1>
-      <p class="cs-subtitle cs-reveal" data-load-delay="160">A connected suite of agents taking over an F&B cost controller's full job — the floor audit and the Excel-bound POS, invoice, and variance reports behind it — so every number lands in one system instead of a spreadsheet rebuilt from scratch every month.</p>
+      <p class="cs-subtitle cs-reveal" data-load-delay="160">An F&B cost controller's job sheet, turned into agents — audits, POS checks, recipe costing, and margin reports in one system, not Excel.</p>
     </div>
   </header>
 
@@ -66,48 +66,44 @@
       <div class="cs-main">
 
         <div class="cs-block">
-          <h2 class="block-label">The Challenge</h2>
-          <p class="block-text">An F&B cost controller's job splits into two very different halves. The first is physical: walk every department — kitchen, bar, store, hygiene, service — auditing compliance on the floor, checklist by checklist. The second is entirely desk-bound: pull POS sales reports, vendor invoice reports, and bill or discount modification reports out of half a dozen systems, then build variance reports, recipe costing, and menu engineering analysis on top of all of it — by hand, in Excel.</p>
-          <p class="block-text">Every outlet, every month, that Excel workflow gets rebuilt almost from scratch: re-importing POS exports, re-keying invoice line items, re-running variance and recipe-cost formulas that drift slightly depending on who built the sheet and when. The floor audit and the desk analysis are two different jobs sharing one job title, and the logic connecting them lives in one controller's head, not in any system.</p>
-          <p class="block-text">At the scale of a controls firm running dozens of outlets across several brands, that's not a once-a-month inconvenience — it's the same manual rebuild multiplied by every outlet, every month, with no record of how this month's sheet differs from last month's.</p>
-        </div>
-
-        <div class="cs-block">
-          <h2 class="block-label">The System</h2>
-          <p class="block-title">A connected suite of agents, not a single tool</p>
-          <p class="block-text">Cost Caddy is being built to take over an F&B cost controller's job end to end — one agent per stage of the work that today happens by hand in Excel, all writing into the same outlet record instead of five disconnected spreadsheets.</p>
-          <p class="block-text">The first of these, the <strong>Audit Agent</strong>, is live: a super admin sets up brands, outlets, auditor logins, and department checklist templates once; the auditor works one mobile flow — metrics, checklist, evidence photos — and submits once, immutably. An AI pass polishes Fail remarks and assigns severity, category, and corrective action against a fixed rubric, with a deterministic classifier as fallback; discount and void registers are read verbatim off evidence photos instead of retyped by hand. The admin reviews and publishes a versioned PDF; the outlet opens it by link, no login required.</p>
-          <p class="block-text">Next are the <strong>Report Agents</strong>: pulling POS sales reports, vendor invoice reports, and bill or discount modification reports directly from source, instead of an auditor re-keying them into a spreadsheet. On top of that same ingested data sit a <strong>Variance Agent</strong> (reconciling stock movement against purchase and sales data), a <strong>Recipe Costing Agent</strong> (ingredient-level dish cost against live purchase prices), and a <strong>Menu Engineering Agent</strong> (profitability and sales-mix ranking per dish — what to push, reprice, or cut).</p>
-          <p class="block-text">Same RBAC model, same outlet and admin roles, throughout — the controller's full job, not just the half that happens on a phone.</p>
-        </div>
-
-        <div class="cs-block">
-          <h2 class="block-label">How It Works</h2>
+          <h2 class="block-label">The Job</h2>
           <ul class="tech-list">
-            <li class="tech-item"><span class="tech-name">Audit Agent</span><span class="tech-role">Live — Mobile checklist capture, OpenAI-polished remarks & severity scoring, evidence OCR, versioned publish</span></li>
-            <li class="tech-item"><span class="tech-name">POS Report Agent</span><span class="tech-role">Building — Ingests POS sales reports directly, no manual export or re-keying</span></li>
-            <li class="tech-item"><span class="tech-name">Invoice & Modification Agent</span><span class="tech-role">Building — Reads vendor invoices and bill/discount modification reports verbatim</span></li>
-            <li class="tech-item"><span class="tech-name">Variance Agent</span><span class="tech-role">Building — Reconciles stock movement against purchase and sales data</span></li>
-            <li class="tech-item"><span class="tech-name">Recipe Costing Agent</span><span class="tech-role">Building — Ingredient-level dish cost against live purchase prices, generated as fast as the audit report</span></li>
-            <li class="tech-item"><span class="tech-name">Menu Engineering Agent</span><span class="tech-role">Building — Profitability and sales-mix ranking per dish</span></li>
+            <li class="tech-item"><span class="tech-name">POS checks</span><span class="tech-role">Voids, discounts, happy hour, comps, staff meals, settlements</span></li>
+            <li class="tech-item"><span class="tech-name">Revenue reconciliation</span><span class="tech-role">POS → PMS transfer, lost postings, daily revenue accuracy</span></li>
+            <li class="tech-item"><span class="tech-name">Cost control</span><span class="tech-role">Cost of sales vs. budget, menu pricing, recipe linking in Materials Control</span></li>
+            <li class="tech-item"><span class="tech-name">Reporting</span><span class="tech-role">Daily & monthly F&B reports, duty drinks, staff meal cost</span></li>
+            <li class="tech-item"><span class="tech-name">Floor checks</span><span class="tech-role">Spot checks, stock-taking, receiving verification</span></li>
+            <li class="tech-item"><span class="tech-name">All of it</span><span class="tech-role">Rebuilt in Excel — every outlet, every report, every month</span></li>
+          </ul>
+        </div>
+
+        <div class="cs-block">
+          <h2 class="block-label">The Agents</h2>
+          <p class="block-text">Cost Caddy turns that job sheet into agents — each one replacing a line item, each one writing into the same outlet record.</p>
+          <ul class="tech-list">
+            <li class="tech-item"><span class="tech-name">Audit Agent</span><span class="tech-role">Live — mobile checklist, OpenAI remark polish, evidence OCR, versioned PDF</span></li>
+            <li class="tech-item"><span class="tech-name">POS Report Agent</span><span class="tech-role">Building — voids, discounts, comps, staff meals, ingested, not retyped</span></li>
+            <li class="tech-item"><span class="tech-name">Invoice & Modification Agent</span><span class="tech-role">Building — vendor invoices and bill edits, read verbatim</span></li>
+            <li class="tech-item"><span class="tech-name">Variance Agent</span><span class="tech-role">Building — stock vs. purchase vs. sales, reconciled</span></li>
+            <li class="tech-item"><span class="tech-name">Recipe Costing Agent</span><span class="tech-role">Building — ingredient-level dish cost, tied to live prices</span></li>
+            <li class="tech-item"><span class="tech-name">Menu Engineering Agent</span><span class="tech-role">Building — dish profitability & mix, ranked</span></li>
           </ul>
         </div>
 
         <div class="cs-block">
           <h2 class="block-label">The Technology</h2>
-          <p class="block-text">Cost Caddy runs on hosted models, not infrastructure Custom AI has to maintain. OpenAI's models do two distinct jobs: a vision model reads evidence photos — discount registers, void logs — and transcribes them verbatim, line by line, before a reviewer ever sees the number; a separate text model polishes raw remark language and assigns severity, category, and corrective action against a fixed rubric. A deterministic classifier runs underneath as a fallback for anything the AI pass doesn't reach.</p>
-          <p class="block-text">Every AI output is reviewer-editable before it's treated as fact, and the model never computes a figure on its own — it narrates and transcribes; totals, percentages, and compliance scores are calculated deterministically and simply read back. That split is what turns a 3–4 day manual compile into a report published in 1–2 hours: the slow part was never the auditor's judgment, it was the retyping, and that's the part now running on API calls instead of a keyboard.</p>
+          <p class="block-text">OpenAI's vision model reads evidence photos verbatim — registers, void logs — before a reviewer sees them. A separate text model polishes remarks and scores severity against a fixed rubric, with a deterministic classifier as fallback. The AI narrates and transcribes; it never computes a number.</p>
         </div>
 
         <div class="cs-block">
           <blockquote class="pull-quote">
-            <p>"We weren't looking for a faster checklist. We wanted the Excel out of the job entirely — the audit, the POS reconciliation, the costing, all of it in one place."</p>
+            <p>"We didn't want a faster checklist. We wanted the leakage caught before the month closed — not after."</p>
           </blockquote>
         </div>
 
         <div class="cs-block">
           <h2 class="block-label">Deployment</h2>
-          <p class="block-text">Cost Caddy runs as a hosted, multi-tenant SaaS — one RBAC-governed database serving the firm's super admin, its auditors, and every client outlet, each with the view built for their role. As each Report Agent ships, it plugs into the same outlet record the Audit Agent already writes to, so the outlet's report grows into one connected view instead of a new standalone feature.</p>
+          <p class="block-text">Hosted, multi-tenant SaaS — one outlet record per brand, each new agent writing into it as it ships.</p>
         </div>
 
       </div>
@@ -117,7 +113,7 @@
         <div class="sidebar-card">
           <h2 class="sidebar-card-label">Engagement Type</h2>
           <div class="sidebar-value">Custom Build</div>
-          <div class="sidebar-desc">End-to-end design, build, and deployment across the audit, reporting, and costing pipeline, tailored to the firm's templates and outlet structure</div>
+          <div class="sidebar-desc">End-to-end design, build, and deployment across the audit, reporting, and costing pipeline</div>
         </div>
 
         <div class="sidebar-card">
@@ -129,37 +125,34 @@
         <div class="sidebar-card">
           <h2 class="sidebar-card-label">Works for</h2>
           <ul class="sidebar-list">
-            <li>F&B cost controllers and audit firms running recurring multi-outlet checklists and reporting</li>
-            <li>Restaurant groups auditing their own brand's outlets in-house</li>
-            <li>Franchisors needing consistent, comparable reports across franchisees</li>
-            <li>Ops teams replacing Excel-based audits, POS reconciliation, and costing with one system</li>
+            <li>F&B cost controllers running multi-outlet checklists and reporting</li>
+            <li>Hotel & restaurant groups auditing their own outlets in-house</li>
+            <li>Franchisors needing consistent reports across franchisees</li>
           </ul>
         </div>
 
         <div class="sidebar-card">
           <h2 class="sidebar-card-label">Integration points</h2>
           <ul class="sidebar-list">
-            <li>OpenAI hosted models — vision OCR for evidence photos, text model for remark polish & severity scoring</li>
+            <li>OpenAI hosted models — vision OCR, remark polish & severity scoring</li>
             <li>Deterministic rubric classifier as AI fallback</li>
             <li>Supabase Storage for photo & PDF evidence</li>
             <li>Report-token links for outlet access — no client login</li>
           </ul>
         </div>
 
-        <div class="sidebar-card">
-          <h2 class="sidebar-card-label">Agent Roadmap</h2>
-          <ul class="sidebar-list">
-            <li>POS Report Agent — direct ingestion, no re-keying</li>
-            <li>Invoice & Modification Agent — verbatim invoice/bill-mod capture</li>
-            <li>Variance Agent — stock vs. purchase vs. sales reconciliation</li>
-            <li>Recipe Costing Agent — ingredient-level dish cost</li>
-            <li>Menu Engineering Agent — profitability & mix ranking</li>
-          </ul>
-        </div>
-
       </aside>
 
     </div>
+
+    <div class="container">
+      <div class="cs-next">
+        <div class="cs-next-label">Live product</div>
+        <h2 class="cs-next-title">costcaddy.co</h2>
+        <a href="https://www.costcaddy.co/" target="_blank" rel="noopener noreferrer" class="cs-next-link">Visit the site →</a>
+      </div>
+    </div>
+
   </section>
 
 </main>
@@ -184,8 +177,8 @@
   }
 
   /* 1400ms ease-out-cubic, identical to index. Only elements carrying an
-     explicit data-target enter this path — "<35 min", "Same day" and
-     "6–8 wks" are static strings and must never be formatted. */
+     explicit data-target enter this path — "<35 min" and "6–8 wks" are
+     static strings and must never be formatted. */
   function countUp(el) {
     var target = parseInt(el.getAttribute('data-target'), 10) || 0;
     var suffix = el.getAttribute('data-suffix') || '';
