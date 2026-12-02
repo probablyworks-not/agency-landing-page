@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom AI for Law — One AI solution for your firm</title>
+
+  <meta name="description" content="Custom AI agents for law firms: client intake, document collection, matter updates, and legal workflow support, built around your practice and reviewed by your team.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Custom AI for Law — One AI solution for your firm">
+  <meta property="og:description" content="Custom AI agents for law firms: client intake, document collection, matter updates, and legal workflow support, built around your practice and reviewed by your team.">
+  <meta property="og:image" content="../logo-mark.png">
+
+  <link rel="icon" type="image/png" href="../logo-mark.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://unpkg.com/lucide@1.39.0/dist/umd/lucide.min.js" defer></script>
+
+  <noscript><style>
+    .eyebrow, .section-sub, .hero-sub, .hero-ctas, .status-line, .card,
+    .case-card, .process-step, .scroll-fade, .cs-block, .sidebar-card,
+    .cs-reveal, .site-nav, .word, .mock-card-a, .mock-card-b {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    #hairline { display: none !important; }
+  </style></noscript>
+<style>.law-capabilities{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:600px){.law-capabilities{grid-template-columns:1fr}}</style></head>
+<body>
+
+<div id="hairline"></div>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<nav class="site-nav" id="nav">
+  <div class="container nav-inner">
+
+    <a href="/" class="nav-logo">
+      <img class="logo-dark" src="../logo-wordmark.png" alt="Custom AI" width="1165" height="245" decoding="async">
+      <img class="logo-light" src="../logo-wordmark-white.png" alt="" aria-hidden="true" width="1165" height="245" decoding="async">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#what-we-do">What We Do</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn-primary nav-cta">Book a Call</a>
+
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-sheet">
+      <span class="sr-only">Menu</span>
+    </button>
+
+  </div>
+</nav>
+
+<div class="nav-sheet" id="nav-sheet" aria-hidden="true">
+  <div class="nav-sheet-top">
+    <img src="../logo-wordmark-white.png" alt="Custom AI" width="1165" height="245" loading="lazy" decoding="async">
+    <button type="button" class="nav-sheet-close" id="nav-sheet-close">
+      <span class="sr-only">Close menu</span>
+    </button>
+  </div>
+  <ul class="nav-sheet-links">
+    <li><a href="#what-we-do">What We Do</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn-primary nav-sheet-cta">Book a Call</a>
+</div>
+
+<main id="main">
+
+  <section id="hero" class="hero band-canvas">
+    <div class="container">
+      <div class="hero-grid">
+
+        <div class="hero-copy">
+          <div class="eyebrow">— BESPOKE AI FOR LAW FIRMS</div>
+
+          <h1 class="hero-headline" id="hero-headline">One AI solution.<br>Built for your <span class="accent-word">firm.</span></h1>
+
+          <p class="hero-sub" id="hero-sub">Verify contracts, research legal questions, search your knowledge, automate routine work, and engage your clients — with one custom AI solution built around your firm.</p>
+
+          <div class="status-line" id="status-line">
+            <span class="status-arrow">→</span>
+            
+            <div class="status-text-wrap" id="status-wrap">
+              <span class="status-phrase active">Contract checks</span>
+              <span class="status-phrase">Research &amp; search</span>
+              <span class="status-phrase">Workflow automation</span>
+              <span class="status-phrase">Client engagement</span>
+            </div>
+            <span class="status-cursor">·</span>
+          </div>
+
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="#contact" class="btn-primary btn-lg">Book a Discovery Call</a>
+            <a href="#what-we-do" class="btn-secondary-light btn-lg">See what we build</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+
+          <div class="mock-card-a">
+            <div class="mock-head">
+              <span class="mock-dot"></span>
+              <span class="mock-label">LEGAL WORKFLOW</span>
+              <span class="mock-chip">CONCEPT</span>
+            </div>
+            <canvas id="schematic-canvas" aria-hidden="true"></canvas>
+          </div>
+
+          <div class="mock-card-b">
+            <span class="mock-label">SOURCES</span>
+            <ul class="mock-src-list">
+              <li class="mock-src-row"><span class="mock-src-plate"><span class="mock-src-dot"></span></span><span class="mock-src-label">Matter files</span></li>
+              <li class="mock-src-row"><span class="mock-src-plate"><span class="mock-src-dot"></span></span><span class="mock-src-label">Firm knowledge</span></li>
+              <li class="mock-src-row"><span class="mock-src-plate"><span class="mock-src-dot"></span></span><span class="mock-src-label">Hearing notes</span></li>
+              <li class="mock-src-row"><span class="mock-src-plate"><span class="mock-src-dot"></span></span><span class="mock-src-label">Client conversations</span></li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="what-we-do" class="band-soft"><div class="container"><div class="section-head"><div><div class="eyebrow">— ONE CONNECTED OFFERING</div><h2 class="section-headline">Your legal work.<br>Better <em>connected.</em></h2></div><p class="section-sub">One solution, configured to your documents, tools, and workflows. Your lawyers review the outputs and make the decisions.</p></div><div class="cards-grid law-capabilities"><article class="card"><div class="card-icon"><i data-lucide="file-check" stroke-width="1.5" aria-hidden="true"></i></div><h3 class="card-title">Contract verification</h3><p class="card-body">Check agreements against your playbooks. Flag missing clauses, inconsistencies, and deviations for your lawyers to review.</p></article><article class="card"><div class="card-icon"><i data-lucide="search" stroke-width="1.5" aria-hidden="true"></i></div><h3 class="card-title">Legal research & search</h3><p class="card-body">Find relevant authorities and permitted firm knowledge. Prepare source-linked research summaries and surface useful precedents.</p></article><article class="card"><div class="card-icon"><i data-lucide="workflow" stroke-width="1.5" aria-hidden="true"></i></div><h3 class="card-title">Workflow automation</h3><p class="card-body">Connect intake, document collection, task assignment, and follow-ups across the tools your team already uses.</p></article><article class="card"><div class="card-icon"><i data-lucide="messages-square" stroke-width="1.5" aria-hidden="true"></i></div><h3 class="card-title">Client engagement</h3><p class="card-body">Respond to enquiries, prepare plain-language matter updates, and keep clients moving with approved reminders.</p></article></div></div></section>
+
+  <section id="contact" class="band-dark">
+    <div class="container">
+
+      <div class="contact-head">
+        <div class="eyebrow">— GET IN TOUCH</div>
+        <h2 class="section-headline">Put AI to work for your <span class="accent-word">firm.</span></h2>
+        <p class="section-sub">Tell us where your team needs support. We’ll scope a focused starting point and build from there.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-panel">
+          <p class="contact-what-label">What to expect</p>
+          <p class="contact-what-text">A 30-minute conversation about your workflows, tools, and review requirements. Leave with a clear starting point for your firm.</p>
+        </div>
+
+        <div class="contact-panel booking-cta-wrap">
+          <a href="https://calendar.app.google/38yqGC61nYZwUVnCA" target="_blank" rel="noopener noreferrer" class="booking-btn">
+            <span class="booking-btn-label">Book a 30-minute discovery call</span>
+          </a>
+          <ul class="booking-meta">
+            <li class="booking-meta-item">
+              <span class="booking-meta-plate"><i data-lucide="clock" stroke-width="1.5" aria-hidden="true"></i></span>
+              <span class="booking-meta-label">30 minutes</span>
+            </li>
+            <li class="booking-meta-item">
+              <span class="booking-meta-plate"><i data-lucide="video" stroke-width="1.5" aria-hidden="true"></i></span>
+              <span class="booking-meta-label">Google Meet or Zoom</span>
+            </li>
+            <li class="booking-meta-item">
+              <span class="booking-meta-plate"><i data-lucide="circle-dollar-sign" stroke-width="1.5" aria-hidden="true"></i></span>
+              <span class="booking-meta-label">Free, no commitment</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-wordmark">Custom AI</div>
+        <div class="footer-tagline">Bespoke AI for law firms.</div>
+        <div class="footer-loc">Based in Bengaluru. Working globally.</div>
+      </div>
+
+      <div>
+        <div class="footer-col-label">Navigate</div>
+        <ul class="footer-links">
+          <li><a href="#what-we-do">What We Do</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-label">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/company/yourcustomai/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/customai.co.in/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="mailto:kartik@customai.co.in">Email</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-cta">
+        <div class="footer-col-label">Get in touch</div>
+        <a href="#contact" class="btn-primary">Book a discovery call</a>
+      </div>
+
+    </div>
+
+    <div class="footer-legal">
+      <span class="footer-copy">© 2026 Custom AI. Law firms · Concept draft.</span>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+/* ==========================================================================
+   Custom AI — index.html behaviour.
+   Two curves, one guard. Everything registered here is either one-shot or
+   torn down when it leaves the viewport. Nothing runs under reduced motion
+   except the observers that only make things visible.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO  = 'IntersectionObserver' in window;
+
+  function $(sel, ctx) { return (ctx || document).querySelector(sel); }
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+
+  /* ------------------------------------------------------------------------
+     THE HERO SCHEMATIC CANVAS
+     Ported from the previous build: same particle physics, spawn rates,
+     easing, dash pattern, glow maths and ping cadence. Re-themed to the
+     light-card tokens (product-ui-card-light on {colors.canvas}), re-centred
+     into a 520x240 logical space (every y is the old y minus 61),
+     devicePixelRatio-aware, and paused whenever it is off-screen, the tab is
+     hidden, or motion is reduced.
+     ------------------------------------------------------------------------ */
+  var schematic = (function () {
+    var canvas = document.getElementById('schematic-canvas');
+    var noop = { activate: function () {} };
+    if (!canvas) return noop;
+    var ctx = canvas.getContext && canvas.getContext('2d');
+    if (!ctx) return noop;
+
+    var W = 520, H = 240;
+    var cardA = canvas.parentNode;
+    var hero  = document.getElementById('hero');
+
+    /* Colour contract — the light palette, for a product-ui-card-light on
+       {colors.canvas}. Three levels in the dark build's ORDER — faintest =
+       grid, structure = hairline, focus = ink — but the separation is carried
+       by COLOUR ALONE, at a uniform 1px stroke. That is how the site's other
+       schematic already works: the #case-studies SVG draws its focus node
+       stroke="#0a0b0d" stroke-width="1" beside stroke="#dee1e6" siblings.
+       Do not re-add the dark build's 1.5px to the MODEL box — that width was
+       compensation for a 38%-alpha white stroke. At full ink it stacks, and
+       because lw() runs under a dpr*s transform it grows with the card: at the
+       1024px breakpoint (s ~= 1.86) it rendered ~2.8 CSS px of solid black,
+       heavier than any rule or border anywhere else on the site. */
+    var C = {
+      grid:      '#eef0f3',   /* {colors.hairline-soft} grid, drawn at a=0.5   */
+      box:       '#dee1e6',   /* {colors.hairline} DATA / ACTION strokes, 1px  */
+      boxStrong: '#0a0b0d',   /* {colors.ink} MODEL box stroke, 1px            */
+      connector: '#dee1e6',   /* {colors.hairline} connectors + arrowheads     */
+      label:     '#0a0b0d',   /* {colors.ink} node labels, 11px/500            */
+      labelSoft: '#5b616e'    /* {colors.body} the MODEL sub-label             */
+    };
+    var ACCENT = '0,82,255';                 /* {colors.primary} — the circuit */
+
+    var nodes = {
+      data:   { x: 24,  y: 94, w: 100, h: 52, label: 'MATTER',   sub: null },
+      model:  { x: 200, y: 82, w: 120, h: 76, label: 'MODEL',  sub: 'inference · eval · ops' },
+      action: { x: 396, y: 94, w: 100, h: 52, label: 'REVIEW', sub: null }
+    };
+    var connectors = [
+      { x1: 124, y1: 120, x2: 200, y2: 120, particles: [] },
+      { x1: 320, y1: 120, x2: 396, y2: 120, particles: [] }
+    ];
+    var junctions = [[200, 120], [320, 120], [260, 82]];
+
+    function spawnParticle(conn) {
+      conn.particles.push({ t: Math.random(), speed: 0.003 + Math.random() * 0.003, life: 1 });
+    }
+    connectors.forEach(function (c) { for (var i = 0; i < 3; i++) spawnParticle(c); });
+
+    var pings = [];
+    function spawnPing() { pings.push({ r: 3, maxR: 28, life: 1, x: 260, y: 82 }); }
+
+    var t = 0, glowT = 0;
+    var s = 1, dprNow = 1;
+
+    /* devicePixelRatio awareness. Node coordinates are never recomputed —
+       only the transform changes, so the 520-wide logical space still holds. */
+    function size() {
+      var cssW = canvas.clientWidth || W;
+      s = cssW / W;
+      dprNow = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width  = Math.round(W * s * dprNow);
+      canvas.height = Math.round(H * s * dprNow);
+      canvas.style.height = (H * s) + 'px';
+      ctx.setTransform(dprNow * s, 0, 0, dprNow * s, 0, 0);
+    }
+    function lw(v) { return Math.max(v, 1 / (s * dprNow)); }
+
+    function pathRect(x, y, w, h, r) {
+      var rr = Math.min(r, w / 2, h / 2);
+      ctx.beginPath();
+      if (ctx.roundRect) { ctx.roundRect(x, y, w, h, rr); return; }
+      ctx.moveTo(x + rr, y);
+      ctx.arcTo(x + w, y,     x + w, y + h, rr);
+      ctx.arcTo(x + w, y + h, x,     y + h, rr);
+      ctx.arcTo(x,     y + h, x,     y,     rr);
+      ctx.arcTo(x,     y,     x + w, y,     rr);
+      ctx.closePath();
+    }
+    function rect(x, y, w, h, stroke, width) {
+      pathRect(x, y, w, h, 6);
+      ctx.strokeStyle = stroke; ctx.lineWidth = lw(width); ctx.stroke();
+    }
+    function line(x1, y1, x2, y2, color, width, dash) {
+      ctx.beginPath();
+      ctx.setLineDash(dash || []);
+      ctx.moveTo(x1, y1); ctx.lineTo(x2, y2);
+      ctx.strokeStyle = color; ctx.lineWidth = lw(width); ctx.stroke();
+      ctx.setLineDash([]);
+    }
+    function arrow(x2, y2) {
+      ctx.beginPath();
+      ctx.moveTo(x2 - 6, y2 - 4); ctx.lineTo(x2, y2); ctx.lineTo(x2 - 6, y2 + 4);
+      ctx.strokeStyle = C.connector; ctx.lineWidth = lw(1); ctx.stroke();
+    }
+    function label(text, x, y, fs, color, weight) {
+      ctx.font = (weight || 400) + ' ' + fs + "px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace";
+      ctx.fillStyle = color;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, x, y);
+    }
+
+    var STATIC_T = [0.25, 0.65];
+
+    function drawFrame(still) {
+      ctx.clearRect(0, 0, W, H);
+      if (!still) { t += 0.012; glowT += 0.03; }
+
+      /* grid */
+      ctx.globalAlpha = 0.5;
+      line(0, 24, W, 24, C.grid, 1);
+      line(0, 216, W, 216, C.grid, 1);
+      line(60, 0, 60, H, C.grid, 1);
+      line(460, 0, 460, H, C.grid, 1);
+      ctx.globalAlpha = 1;
+
+      /* dashed connectors + arrowheads */
+      connectors.forEach(function (c) {
+        line(c.x1, c.y1, c.x2, c.y2, C.connector, 1, [3, 4]);
+        arrow(c.x2, c.y2);
+      });
+
+      /* MODEL bloom — always on, so a still frame never reads flat */
+      var glow = still ? 0.5 : (Math.sin(glowT) * 0.5 + 0.5);
+      var n = nodes.model, cx = n.x + n.w / 2, cy = n.y + n.h / 2;
+      if (glow > 0.01) {
+        var grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, 80);
+        /* 0.08, not the dark build's 0.16: on #16181c a 16% blue lifted to a
+           barely-there haze, on #ffffff it darkens to a visible blue stain.
+           Halved, it lands at the same perceptual weight. */
+        grad.addColorStop(0, 'rgba(' + ACCENT + ',' + (glow * 0.08) + ')');
+        grad.addColorStop(1, 'rgba(' + ACCENT + ',0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath(); ctx.ellipse(cx, cy, 80, 60, 0, 0, Math.PI * 2); ctx.fill();
+      }
+
+      /* ping rings */
+      if (!still) {
+        pings = pings.filter(function (p) { return p.life > 0; });
+        pings.forEach(function (p) {
+          p.r += (p.maxR - p.r) * 0.06;
+          p.life -= 0.018;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(' + ACCENT + ',' + (p.life * 0.6) + ')';
+          ctx.lineWidth = lw(1);
+          ctx.stroke();
+        });
+      }
+
+      /* the three-node spine */
+      [{ node: nodes.data,   border: C.box,       width: 1 },
+       { node: nodes.model,  border: C.boxStrong, width: 1 },
+       { node: nodes.action, border: C.box,       width: 1 }].forEach(function (o) {
+        var nd = o.node;
+        rect(nd.x, nd.y, nd.w, nd.h, o.border, o.width);
+        label(nd.label, nd.x + nd.w / 2, nd.y + (nd.sub ? nd.h / 2 - 10 : nd.h / 2), 11, C.label, 500);
+        if (nd.sub) label(nd.sub, nd.x + nd.w / 2, nd.y + nd.h / 2 + 10, 8, C.labelSoft);
+      });
+
+      /* particles + gradient trails */
+      connectors.forEach(function (c) {
+        var list;
+        if (still) {
+          list = STATIC_T.map(function (v) { return { t: v }; });
+        } else {
+          if (Math.random() < 0.025) spawnParticle(c);
+          c.particles = c.particles.filter(function (p) { return p.t <= 1 && p.life > 0; });
+          list = c.particles;
+        }
+        list.forEach(function (p) {
+          if (!still) p.t += p.speed;
+          var px = c.x1 + (c.x2 - c.x1) * p.t;
+          var py = c.y1 + (c.y2 - c.y1) * p.t;
+          var fade = p.t < 0.15 ? p.t / 0.15 : (p.t > 0.85 ? (1 - p.t) / 0.15 : 1);
+          var tx0 = c.x1 + (c.x2 - c.x1) * Math.max(0, p.t - 0.12);
+          ctx.beginPath();
+          ctx.moveTo(tx0, py); ctx.lineTo(px, py);
+          var tg = ctx.createLinearGradient(tx0, py, px, py);
+          tg.addColorStop(0, 'rgba(' + ACCENT + ',0)');
+          tg.addColorStop(1, 'rgba(' + ACCENT + ',' + (fade * 0.7) + ')');
+          ctx.strokeStyle = tg; ctx.lineWidth = lw(1.5); ctx.setLineDash([]); ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(px, py, 2.5, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(' + ACCENT + ',' + fade + ')';
+          ctx.fill();
+        });
+      });
+
+      /* pulsing junction dots */
+      junctions.forEach(function (pt, i) {
+        var pulse = still ? 1 : (Math.sin(t * 1.8 + i * 2.1) * 0.3 + 0.7);
+        ctx.beginPath();
+        ctx.arc(pt[0], pt[1], 3, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + ACCENT + ',' + pulse + ')';
+        ctx.fill();
+      });
+    }
+
+    /* lifecycle — no setInterval anywhere, so a pause is total */
+    var raf = null, running = false, lastPing = 0;
+    function loop(ts) {
+      if (!running) return;
+      if (ts - lastPing > 1400) { spawnPing(); lastPing = ts; }
+      drawFrame(false);
+      raf = window.requestAnimationFrame(loop);
+    }
+    function start() {
+      if (running || reduce) return;
+      running = true; lastPing = 0;
+      raf = window.requestAnimationFrame(loop);
+    }
+    function stop() {
+      running = false;
+      if (raf) window.cancelAnimationFrame(raf);
+      raf = null;
+    }
+    function heroInView() {
+      if (!hero) return true;
+      var r = hero.getBoundingClientRect();
+      return r.bottom > 0 && r.top < (window.innerHeight || 0);
+    }
+
+    /* first draw is gated on the real JetBrains Mono face */
+    var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : null;
+    function paintFirst() {
+      size();
+      drawFrame(true);
+      if (window.ResizeObserver && cardA) {
+        new window.ResizeObserver(function () {
+          size();
+          if (!running) drawFrame(reduce);
+        }).observe(cardA);
+      }
+    }
+    if (fontsReady && fontsReady.then) { fontsReady.then(paintFirst)['catch'](paintFirst); }
+    else { paintFirst(); }
+
+    function activate() {
+      if (reduce) return;
+      if (hasIO && hero) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
+        }, { threshold: 0 }).observe(hero);
+      } else {
+        start();
+      }
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stop();
+        else if (heroInView()) start();
+      });
+    }
+
+    return { activate: activate };
+  })();
+
+  /* ------------------------------------------------------------------------
+     BOOT — everything below runs on DOMContentLoaded, which is after the
+     deferred lucide script has executed.
+     ------------------------------------------------------------------------ */
+  function boot() {
+
+    /* ---- 1 · headline word-split ----------------------------------------
+       Every headline, the h1 included, carries its copy in the markup. Text
+       nodes split on whitespace; element nodes (<em>, the accent span)
+       survive whole via outerHTML. The accent-word rule depends on this.   */
+    var heroHeadline = document.getElementById('hero-headline');
+
+    $$('.section-headline, #hero-headline').forEach(function (h) {
+      var parts = [];
+      Array.prototype.forEach.call(h.childNodes, function (node) {
+        if (node.nodeType === 3) {
+          node.textContent.split(/\s+/).forEach(function (w) { if (w) parts.push(w); });
+        } else if (node.nodeType === 1) {
+          parts.push(node.outerHTML);
+        }
+      });
+      h.innerHTML = parts.map(function (p) { return '<span class="word">' + p + '</span>'; }).join(' ');
+    });
+
+    /* ---- 2 · status ticker ------------------------------------------------
+       The four phrases are authored in the markup; JS only walks .active. */
+    var wrap = document.getElementById('status-wrap');
+    var phraseEls = wrap ? $$('.status-phrase', wrap) : [];
+    var phraseIdx = 0;
+    function cyclePhrase() {
+      var cur = phraseEls[phraseIdx];
+      phraseIdx = (phraseIdx + 1) % phraseEls.length;
+      var next = phraseEls[phraseIdx];
+      cur.classList.remove('active');
+      cur.classList.add('exit');
+      window.setTimeout(function () { cur.classList.remove('exit'); }, 300);
+      next.classList.add('active');
+    }
+
+    /* ---- 3 · nav state ---------------------------------------------------
+       One observer, a 1px detection line at the nav's MID-LINE (y 32-33),
+       watching the two dark bands — #how-we-work and #contact.
+
+       Why the mid-line and not either edge. The light nav is translucent
+       (--nav-bg-light, 88% white) over a 12px backdrop blur, so while a dark
+       band's top edge sits behind the strip the nav renders as a white-to-grey
+       vertical smear (88% white over #0a0b0d resolves to ~#e1e1e1). A line at
+       y=0 only flips once the band has covered the WHOLE 64px strip, so that
+       smear ran for a full nav-height. A line at y=64 flips a whole nav-height
+       early, leaving an opaque black bar detached above the band by a growing
+       light gap. y=32 halves both: the worst case is ~32px either way.
+
+       Entry and exit are deliberately asymmetric. Entry (band top crossing
+       y=32) is what this margin moves; exit still waits for the band's BOTTOM
+       to clear y=0, because by then the nav is opaque --color-surface-dark and
+       an opaque strip over a light band is a clean hard edge, not a smear.
+
+       The nav's LOAD state is the light one (.site-nav's base rule), which is
+       correct over the light hero — there is no pre-emptive .on-dark here.
+       Rebuilt on resize because rootMargin takes no calc(). */
+    var nav = document.getElementById('nav');
+    var darkBands = ['how-we-work', 'contact']
+      .map(function (id) { return document.getElementById(id); })
+      .filter(Boolean);
+    var over = {};
+    var navObs = null;
+
+    function syncNav() {
+      if (!nav) return;
+      var hit = darkBands.some(function (b) { return over[b.id]; });
+      nav.classList.toggle('on-dark', hit);
+    }
+    function buildNavObserver() {
+      if (!nav || !hasIO || !darkBands.length) return;
+      if (navObs) navObs.disconnect();
+      var below = Math.max(0, (window.innerHeight || 0) - 33);
+      navObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { over[e.target.id] = e.isIntersecting; });
+        syncNav();
+      }, { rootMargin: '0px 0px -' + below + 'px 0px', threshold: 0 });
+      darkBands.forEach(function (b) { navObs.observe(b); });
+    }
+    buildNavObserver();
+    window.addEventListener('resize', buildNavObserver);
+
+    /* ---- 4 · mobile sheet ------------------------------------------------- */
+    var toggle = document.getElementById('nav-toggle');
+    var sheet = document.getElementById('nav-sheet');
+    var sheetClose = document.getElementById('nav-sheet-close');
+    var sheetIsOpen = false, closeTimer = null;
+
+    /* The sheet is a full-viewport overlay. The Tab trap below only holds
+       keyboard focus; without inert, a virtual cursor or swipe navigation
+       walks straight past the sheet into the page behind it. The nav strip
+       itself needs no treatment — its links and CTA are display:none at this
+       breakpoint and the toggle must stay reachable for focus return. */
+    var behindSheet = [document.getElementById('main'), $('.site-footer')]
+      .filter(Boolean);
+    function setBehindInert(state) {
+      behindSheet.forEach(function (el) { el.inert = state; });
+    }
+
+    function sheetFocusables() {
+      return $$('a[href], button', sheet).filter(function (el) { return el.offsetParent !== null; });
+    }
+    function openSheet() {
+      if (!sheet || sheetIsOpen) return;
+      sheetIsOpen = true;
+      if (closeTimer) { window.clearTimeout(closeTimer); closeTimer = null; }
+      setBehindInert(true);
+      sheet.classList.add('open');
+      sheet.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('nav-open');
+      if (toggle) toggle.setAttribute('aria-expanded', 'true');
+      void sheet.offsetWidth;
+      sheet.classList.add('shown');
+      var f = sheetFocusables();
+      if (f.length) f[0].focus();
+    }
+    function closeSheet(giveFocusBack) {
+      if (!sheet || !sheetIsOpen) return;
+      sheetIsOpen = false;
+      /* cleared before toggle.focus() below, so focus can return to it */
+      setBehindInert(false);
+      sheet.classList.remove('shown');
+      document.body.classList.remove('nav-open');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      var finish = function () {
+        sheet.classList.remove('open');
+        sheet.setAttribute('aria-hidden', 'true');
+        closeTimer = null;
+      };
+      if (reduce) finish();
+      else closeTimer = window.setTimeout(finish, 240);
+      if (giveFocusBack !== false && toggle) toggle.focus();
+    }
+    if (toggle) toggle.addEventListener('click', function () { sheetIsOpen ? closeSheet() : openSheet(); });
+    if (sheetClose) sheetClose.addEventListener('click', function () { closeSheet(); });
+    if (sheet) {
+      sheet.addEventListener('click', function (e) {
+        if (e.target === sheet) { closeSheet(); return; }
+        if (e.target.closest && e.target.closest('a[href]')) closeSheet(false);
+      });
+    }
+    document.addEventListener('keydown', function (e) {
+      if (!sheetIsOpen) return;
+      if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); closeSheet(); return; }
+      if (e.key !== 'Tab') return;
+      var f = sheetFocusables();
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    window.addEventListener('resize', function () {
+      if (sheetIsOpen && window.innerWidth > 900) closeSheet(false);
+    });
+
+    /* ---- 5 · scroll reveals — one observer, one-shot ---------------------- */
+    var heroEyebrow = $('#hero .eyebrow');
+    var revealTargets = $$('.eyebrow, .section-headline, .section-sub, .card, .case-card, .process-step, .scroll-fade')
+      .filter(function (el) { return el !== heroEyebrow; });
+
+    function reveal(el) {
+      if (el.classList.contains('section-headline')) {
+        el.classList.add('in');
+        $$('.word', el).forEach(function (w, i) {
+          if (reduce) { w.classList.add('in'); return; }
+          window.setTimeout(function () { w.classList.add('in'); }, i * 60);
+        });
+        return;
+      }
+      var d = 0;
+      if (el.hasAttribute('data-delay')) d = parseInt(el.getAttribute('data-delay'), 10) || 0;
+      else if (el.hasAttribute('data-step')) d = (parseInt(el.getAttribute('data-step'), 10) || 0) * 100;
+      if (reduce || !d) { el.classList.add('in'); return; }
+      window.setTimeout(function () { el.classList.add('in'); }, d);
+    }
+
+    if (reduce || !hasIO) {
+      revealTargets.forEach(reveal);
+    } else {
+      var revealObs = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          obs.unobserve(e.target);
+          reveal(e.target);
+        });
+      }, { threshold: 0.2 });
+      revealTargets.forEach(function (el) { revealObs.observe(el); });
+    }
+
+    /* ---- 6 · active process step -----------------------------------------
+       One observer over all four steps; only the best-covered step is blue,
+       so the band always has exactly one blue moment. */
+    var steps = $$('.process-step');
+    if (steps.length && hasIO) {
+      var ratios = steps.map(function () { return 0; });
+      var stepObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var i = steps.indexOf(e.target);
+          if (i > -1) ratios[i] = e.isIntersecting ? e.intersectionRatio : 0;
+        });
+        var best = -1, bestRatio = 0;
+        ratios.forEach(function (r, i) { if (r > bestRatio) { bestRatio = r; best = i; } });
+        steps.forEach(function (st, i) { st.classList.toggle('active-step', i === best); });
+      }, { threshold: [0, 0.25, 0.5, 0.75, 1], rootMargin: '-35% 0px -35% 0px' });
+      steps.forEach(function (st) { stepObs.observe(st); });
+    }
+
+    /* ---- 7 · count-up ----------------------------------------------------
+       Only [data-target] enters this path. The "<10 min" metric has no
+       data-target and is never touched. */
+    function countUp(el) {
+      var target = parseInt(el.getAttribute('data-target'), 10) || 0;
+      var suffix = el.getAttribute('data-suffix') || '';
+      if (reduce) { el.textContent = target + suffix; return; }
+      var dur = 1400, t0 = null;
+      function frame(ts) {
+        if (t0 === null) t0 = ts;
+        var p = Math.min((ts - t0) / dur, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+        if (p < 1) window.requestAnimationFrame(frame);
+      }
+      window.requestAnimationFrame(frame);
+    }
+    var counters = $$('.metric-val[data-target]');
+    if (counters.length) {
+      if (reduce || !hasIO) {
+        counters.forEach(countUp);
+      } else {
+        var countObs = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            obs.unobserve(e.target);
+            countUp(e.target);
+          });
+        }, { threshold: 0.5 });
+        counters.forEach(function (el) { countObs.observe(el); });
+      }
+    }
+
+    /* ---- 8 · load choreography — ~1.0s ------------------------------------ */
+    var hairline   = document.getElementById('hairline');
+    var heroSub    = document.getElementById('hero-sub');
+    var statusLine = document.getElementById('status-line');
+    var heroCtas   = document.getElementById('hero-ctas');
+    var heroVisual = document.getElementById('hero-visual');
+    var heroWordEls = heroHeadline ? $$('.word', heroHeadline) : [];
+
+    if (reduce) {
+      if (nav) nav.classList.add('loaded');
+      [heroEyebrow, heroSub, statusLine, heroCtas, heroVisual].forEach(function (el) {
+        if (el) el.classList.add('in');
+      });
+      heroWordEls.forEach(function (w) { w.classList.add('in'); });
+      /* No hairline flourish and no rAF is ever registered. The ticker DOES
+         still run: styles.css §20 collapses its transition to .01ms, so the
+         swap is an instant cut with no motion, and all four contract phrases
+         become readable instead of only the first. */
+      if (phraseEls.length > 1) window.setInterval(cyclePhrase, 2200);
+    } else {
+      if (hairline) {
+        window.requestAnimationFrame(function () { hairline.classList.add('in'); });
+        window.setTimeout(function () { hairline.classList.add('out'); }, 620);
+        window.setTimeout(function () { hairline.style.display = 'none'; }, 940);
+      }
+      window.setTimeout(function () { if (nav) nav.classList.add('loaded'); }, 120);
+      window.setTimeout(function () { if (heroEyebrow) heroEyebrow.classList.add('in'); }, 200);
+      heroWordEls.forEach(function (w, i) {
+        window.setTimeout(function () { w.classList.add('in'); }, 240 + i * 50);
+      });
+      window.setTimeout(function () { if (heroVisual) heroVisual.classList.add('in'); }, 320);
+      window.setTimeout(function () { if (heroSub) heroSub.classList.add('in'); }, 700);
+      window.setTimeout(function () {
+        if (statusLine) statusLine.classList.add('in');
+        if (phraseEls.length > 1) window.setInterval(cyclePhrase, 2200);
+      }, 820);
+      window.setTimeout(function () { if (heroCtas) heroCtas.classList.add('in'); }, 920);
+      window.setTimeout(function () { schematic.activate(); }, 1000);
+    }
+
+    /* ---- 9 · icons last --------------------------------------------------
+       Guarded and placed after every observer and timer, so a CDN failure
+       costs icons only. Every plate has a fixed pixel size, so it cannot
+       shift the layout either. */
+    if (window.lucide && typeof window.lucide.createIcons === 'function') {
+      window.lucide.createIcons();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+})();
+</script>
+
+</body>
+</html>
